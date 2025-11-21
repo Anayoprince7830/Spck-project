@@ -1,0 +1,494 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body{
+  background-color: #0b1418;
+  margin: 0;
+  color: white;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+/** Navigation section**/
+
+header{
+  position: fixed;
+  width: 100%;
+  background: #0b1418;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  z-index: 1000;
+  text-align: center;
+}
+i{
+  color: white;
+  cursor: pointer;
+  font-size: 35px;
+}
+.logo {
+  width: 100px;
+  height: auto;
+  border-radius: 50%;  
+  object-fit: contain; 
+}
+nav{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+ul{
+ display: flex;
+ list-style: none;
+}
+ul li{
+  padding: 6px;
+}
+ul li a{
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+#slideBar{
+  position: absolute;
+  width: 100%;
+  left: 0;
+  height: 300px;
+  box-sizing: border-box;
+  margin-top: 80px;
+  background: #0b1418;
+  display: none;
+}
+#slideBar.active{
+  display: block;
+}
+.spc{
+  display: flex;
+  flex-direction: column;
+}
+
+/** Hero Section **/
+
+.cover{
+  background-color: #132027;
+  position: relative;
+}
+.coverimg{
+    width: 100%;
+  height: 460px;
+  display: block;
+  object-fit: cover;
+  opacity: 0.4;
+  background-size: cover;
+}
+.heading{
+  padding: 20px;
+  position: absolute;
+  top: 15rem;
+}
+.heading h1{
+  font-family: "Stack Sans Notch", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-size: 50px;
+  font-style: normal;
+  letter-spacing: 2px;
+  margin-left: 20rem;
+}
+
+/** Mission Section**/
+
+.card {
+    font-family: 'Poppins', sans-serif;
+  background: #0b1418;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.card img,
+.imgg {
+   width: 100%;
+  height: 500px;
+  display: block;
+  object-fit: cover;
+}
+
+.cardTex, .cardTexx {
+   padding: 60px ;
+   margin-left: 4rem;
+   width: 568px;
+   margin: 0;
+   background: #132027;
+}
+
+.card h1 {
+    text-align: center;
+  color: #d9a437;
+  font-size: 27px;
+  font-weight: bold;
+}
+
+.card p {
+  color: #cfd3d6;
+  padding: 20px;
+  font-size: 15px;
+}
+
+.fafa p {
+  font-size: 15px;
+  padding: 0 0 0 0;
+  display: flex;
+  align-items: center;
+}
+.fafa i {
+  color: #ffb800; 
+  font-size: 20px;
+  margin-right: 8px;
+}
+
+/* --- STAR RATING (ADD ANYWHERE YOU WANT) --- */
+.stars {
+  margin: 0;
+}
+.stars i {
+  color: #ffb800;
+  font-size: 20px;
+  margin-right: 3px;
+}
+
+.Book, .Bookk{
+    padding: 15px 5px;
+  border: none;
+  background: linear-gradient(180deg, #e6b24a 0%, #c28e22 100%);
+  color: white;
+  border-radius: 50px;
+  font-size: 20px;
+  width: 190px;
+  margin: 20px;
+  margin-bottom: 0;
+  cursor: pointer;
+  transition: transform 0.4s ease;
+}
+
+.Bookk a {
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+  letter-spacing: 0.3px;
+}
+
+.Bookk:hover {
+  background: #222;
+}
+
+/** Last Section**/
+
+.srcc{
+    background-color: #132027;
+}
+.src{
+  width: 100%;
+  height: 300px;
+  display: block;
+  object-fit: cover;
+  opacity: 1;
+  background-size: cover;
+}
+.ondo{
+  position: absolute;
+  top: 162rem;
+  text-align: center;
+  left: 1rem;
+  line-height: 1.4;
+  letter-spacing: 2px;
+}
+h3 {
+    font-family: 'Arial', sans-serif;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #333;
+}
+.pipi {
+    color: #ff6f61;
+    text-transform: uppercase;
+}
+.pipilo {
+    color: #4a90e2;
+    text-transform: uppercase;
+}
+.pipilolo{
+  color: white;
+}
+h3 span {
+    transition: color 0.3s ease;
+}
+h3 span:hover {
+    color: #f5a623;
+}
+.Book{
+  padding: 15px 5px;
+  border: none;
+  background: linear-gradient(180deg, #e6b24a 0%, #c28e22 100%);
+  color: white;
+  border-radius: 50px;
+  font-size: 20px;
+  width: 150px;
+  margin: 20px;
+  margin-bottom: 10px;
+  cursor: pointer;
+transition: transform 0.4s ease;
+}
+.Book:hover{
+  background: #e6b24a;
+  transform: scale(1.09);
+}
+
+
+/* ===== Footer Section ===== */
+
+.footer {
+  background-color: #0b1418;
+  color: #ffffff;
+  padding: 20px;
+  font-family: 'Poppins', sans-serif;
+}
+.subtitle{
+  margin-top: 20px;
+}
+.ULL{
+  display: flex;
+  flex-direction: column;
+}
+.ULL a{
+  text-decoration: none;
+}
+.ULL li{
+  font-size: 13px;
+}
+h6{
+  font-size: 30px;
+  font-weight: 700;
+}
+.subtitle{
+  font-size: 20px;
+  top: 2rem;
+}
+.footer-links h6{
+  margin-top: 2rem;
+  font-size: 25px;
+  color:  #f5b642;
+}
+.footer-social h6{
+   margin-top: 2rem;
+  font-size: 25px;
+  color:  #f5b642;
+}
+.social-icons{
+    margin-top: 1rem;
+   
+}
+.social-icons a i{
+  display: inline-flex;
+  justify-content: center;
+  padding: 10px;
+  border: 1.2px solid  #f5b642;
+  border-radius: 5px;
+  color: #f5b642;
+  margin-right: 10px;
+}
+.logg {
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  font-size: 42px;
+  color: #ffffff;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  position: relative;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+.logg .too {
+  color: #f5b642;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+.logg:hover {
+  color: #f5b642;
+  text-shadow: 0 0 12px rgba(245, 182, 66, 0.6);
+  transform: scale(1.04);
+}
+.logg::after {
+  content: "";
+  display: block;
+  width: 40%;
+  height: 3px;
+  background: linear-gradient(90deg, #f5b642, #ffcc70);
+  margin: 6px auto 0;
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+.logg:hover::after {
+  width: 70%;
+}
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 20px;
+  font-size: 0.85rem;
+}
+
+/* ============================
+   MOBILE LAYOUT (max-width: 768px)
+===============================*/
+
+@media (max-width: 768px) {
+
+  /* ==== NAVIGATION ==== */
+  header {
+    padding: 15px;
+  }
+
+  nav ul {
+    display: none;
+  }
+
+  #slideBar {
+    height: auto;
+    padding: 20px 0;
+  }
+
+  .spc {
+    gap: 15px;
+    text-align: center;
+  }
+
+  ul li a {
+    font-size: 18px;
+  }
+
+  .logo {
+    width: 70px;
+  }
+
+  i {
+    font-size: 30px;
+  }
+
+  /* ==== HERO SECTION ==== */
+  .coverimg {
+    height: 300px;
+  }
+
+  .heading {
+    top: 10rem;
+    left: 4.4rem;
+    padding: 10px;
+  }
+
+  .heading h1 {
+    margin-left: 0;
+    font-size: 32px;
+    text-align: center;
+  }
+
+  /* ==== MISSION SECTION ==== */
+
+  /* Remove absolute positioning */
+  .slide-left,
+  .slide-right {
+    position: static !important;
+    transform: none !important;
+    width: 100% !important;
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Fix card layout */
+  .card {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100%;
+    padding: 0;
+    margin: 0 0;
+  }
+
+  /* Images always first */
+  .card img {
+    order: 0 !important;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+  }
+
+  /* Content always second */
+  .cardTex,
+  .cardTexx {
+    order: 1 !important;
+    width: 100%;
+    padding: 25px 20px;
+    background: #132027;
+    box-sizing: border-box;
+  }
+  /* ==== LAST SECTION ==== */
+  .src {
+    height: 200px;
+  }
+
+  .ondo {
+    top: auto;
+    bottom: 20px;
+    left: 0;
+    width: 100%;
+    position: relative;
+    padding: 20px;
+  }
+
+  h3 {
+    font-size: 1.5rem;
+  }
+
+  .Book {
+    width: 130px;
+    font-size: 18px;
+  }
+
+  /* ==== FOOTER ==== */
+  .footer {
+    padding: 30px 10px;
+    text-align: center;
+  }
+
+  .footer-links h6,
+  .footer-social h6 {
+    font-size: 20px;
+  }
+
+  .ULL {
+    align-items: center;
+  }
+
+  .ULL li {
+    font-size: 14px;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+
+  .social-icons a i {
+    padding: 8px;
+    font-size: 16px;
+  }
+
+  .logg {
+    font-size: 32px;
+  }
+}
+
